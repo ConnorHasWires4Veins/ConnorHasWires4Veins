@@ -7,6 +7,11 @@
  * friend requests: send the requests! though I have so many friends I probably won’t remember who u r sorry  T-T
  * please be patient! this robot is very slow and has many errors and will take a while to reply and sometimes won’t know how to reply! this robot is also very shy but loves interacting with people!!
 
+    # dni!
+   * Roblox make a cake fans (nothing against yall just had a bad experience with the staff and I don’t wanna be reminded of that :c) if you are a fan js don’t bring it up
+   * anyone over 18 (some exceptions) I am a minor and feel uncomfortable around most adults
+   * darkshippers!!! idc what excuse you have problematic ships are YUCK!!
+
     that’s all for boundaries ^_^ have some info on me!
 
 
